@@ -1,5 +1,7 @@
+import Navbar from "../components/Navbar";
+
 function Homepage() {
-    return <h1>this is homepage</h1>
+    return <p>this is homepage</p>
 };
 
-export default Homepage
+export default Homepage;
