@@ -4,7 +4,7 @@ import { NavLink } from "react-router-dom";
 function Navbar() {
   return (
     <aside className={styles.sidebar} dir="rtl">
-      <div className={styles["sidebar-header"]}>
+      <NavLink to="/" className={styles["sidebar-header"]}>
         <img
           className={styles["project-logo"]}
           src="lg.svg"
@@ -15,7 +15,7 @@ function Navbar() {
           <h2>بهینه‌سازی مصرف انرژی</h2>
           <p>دانشکدگان مدیریت دانشگاه تهران</p>
         </div>
-      </div>
+      </NavLink>
 
       <nav className={styles["sidebar-nav"]}>
         <NavLink to="/" end={true} className={styles["isActive"]}>
