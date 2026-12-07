@@ -3,7 +3,7 @@
   width: 250px;
   min-width: 250px;
   height: 100vh;
-  background-color: #17232e;
+  background-color: #17232f;
   color: #ffffff;
 
   display: flex;
@@ -86,10 +86,15 @@
   text-align: right;
   padding-right: 0.5rem;
   color: white;
+  height: 6.5vh;
+  display: flex;
+  align-items: center;
+  gap: 7.5px;
 }
 
 .isActive:global(.active) {
-  background-color: #5B91A3;
+  background-color: #24549b;
+  border-radius: 10px;
 }
 
 .nav-link.active {
@@ -98,6 +103,9 @@
   font-weight: 600;
 }
 
+.navContent {
+  padding-bottom: 2.75%;
+}
 .sidebar-footer {
   margin-top: auto;
   padding: 15px 5px 0;
